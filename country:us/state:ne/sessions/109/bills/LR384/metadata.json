@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Notice of hearing for November 05, 2026",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T17:24:18Z"
+      }
+    },
+    {
       "description": "Notice of hearing for October 30, 2026 (cancel)",
       "date": "2026-08-14",
       "organization_id": "~{\"classification\": \"legislature\"}",
@@ -119,7 +129,7 @@
     "division_id": "ocd-division/country:us/state:ne"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-18T09:00:23Z",
+    "logs_latest_update": "2026-12-07T17:24:18Z",
     "text_extraction_latest_update": "2026-08-18T09:01:20.396710Z"
   }
 }
